@@ -10,7 +10,7 @@ def main() -> None:
         device=-1,  # CPU; suitable for a MacBook without a dedicated GPU.
     )
     examples = [
-        "The setup was straightforward and the result was useful.",
+        "The service was awful, but the food was great.",
         "The instructions were confusing and I could not finish the task.",
     ]
     for sentence, result in zip(examples, classifier(examples)):
